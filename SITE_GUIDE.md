@@ -19,8 +19,9 @@ Open http://127.0.0.1:4178/. Stop with Ctrl+C. A local HTTP server is required f
 - Studies: data and evaluation context, with a link to all records of a study.
 - Methods: readable English/Russian documents.
 - Downloads: complete documentary ZIP, definitions CSV, results CSV and integrity manifest.
+- Say thanks: voluntary author support with asset/network labels and address-copy buttons; the same public addresses are used by Bitcoin Puzzle Research.
 
-The language switch preserves the current view, record and query. Direct links use hash routes and work under a GitHub Pages project subpath. Filter state is stored in the URL. No analytics, CDN, account connection or third-party runtime API is used.
+English is the default language when opening the bare site URL. Explicit `#/ru/` links and the RU button select Russian. The language switch preserves the current view, record and query. Direct links use hash routes and work under a GitHub Pages project subpath. Filter state is stored in the URL. No analytics, CDN, account connection or third-party runtime API is used.
 
 The two introductory cards above the filters explain how to use the public archive with an AI agent and how to read account metrics, horizons and JSON parameters. The parameter example has a five-minute signal grid; its bar counts are not universal units for other definitions.
 

@@ -9,8 +9,8 @@
     },
     {
       "path": "SITE_GUIDE.md",
-      "bytes": 3168,
-      "sha256": "5a2544fd886fa32a31185cabc4d56dd9f3eb004eb58001b3fc29882f7c949d16"
+      "bytes": 3443,
+      "sha256": "b15fd68193a105c29aa6edc5f6da7120ff1fee45c709710db39d12cd203c61f2"
     },
     {
       "path": "AGENTS.md",
@@ -19,8 +19,8 @@
     },
     {
       "path": ".gitignore",
-      "bytes": 35,
-      "sha256": "5fa533a2c7bb4ed30d93cfce97ffad872c9ed9ea88c4ddb97cd1c70bf17f8e67"
+      "bytes": 33,
+      "sha256": "2b216731afbd149c89fe7c54e5bd2cee6ca62d5c29e6e90906285f77e7fc87f1"
     },
     {
       "path": ".gitattributes",
@@ -39,18 +39,18 @@
     },
     {
       "path": "tools/index.html",
-      "bytes": 2301,
-      "sha256": "e0272f3ee3cbc33fa44ed3fa7769c7648cd00bae62efceb8fb717525efd7a78f"
+      "bytes": 2214,
+      "sha256": "5933cc53036f0d8dfe881336a810f63b7f6ef7a66688fb7854465d92a709259e"
     },
     {
       "path": "tools/style.css",
-      "bytes": 18257,
-      "sha256": "afe29d43423e367e8bbfc25d3b2d839782c92b07a6a6bfab13594766b77c3fd0"
+      "bytes": 20531,
+      "sha256": "052a8c8b553c3f38f389be0929939597683632d2769cd8de6510370a6ec478e5"
     },
     {
       "path": "tools/app.js",
-      "bytes": 57726,
-      "sha256": "63abec1e5d6f133982bcf00d542092f49dedcb6f5daf6a7fe72aa35ee05f4f1f"
+      "bytes": 62995,
+      "sha256": "6ee2d9821aeb9303ddeb6972c8d9ea6b8d2241b1b2c4de47ef3ccad5280e98b7"
     },
     {
       "path": "tools/favicon.svg",
