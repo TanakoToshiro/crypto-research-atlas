@@ -1,0 +1,9 @@
+public_id,asset,family_label,latest_stress_continuous_usdt,previous_stress_continuous_usdt,previous_stress_episode_median_usdt,final_gate
+H01,XRPUSDT,Position imbalance,1126.156774,606.0650269,960.8329437,REJECTED
+H02,ETHUSDT,Failed range break,1015.400654,726.4042612,973.8888429,REJECTED
+H03,SOLUSDT,Failed range break,1073.252158,629.5183016,974.6148164,REJECTED
+H04,ETHUSDT,Calendar rule,1058.204561,880.0692506,996.802555,REJECTED
+H05,BTCUSDT,Cross-asset dispersion reversal,1085.678102,904.4894354,991.6702486,REJECTED
+H06,XRPUSDT,Moving-average fade,1156.060783,444.248525,1004.967374,REJECTED
+H07,ETHUSDT,Previous-day flow,1215.805949,770.2917861,1004.35563,REJECTED
+H08,SOLUSDT,Previous-day position change,1010.240427,1015.170542,998.1689255,REJECTED

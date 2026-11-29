@@ -1,0 +1,10 @@
+wave_id,label,definitions,risk_systems,stress_profiles,strict_passes
+W01,Continuous 15m,519,343,127,0
+W02,Independent 15m,332,252,49,0
+W03,Flow and position statistics,560,287,43,0
+W04,Position statistics across years,96,96,96,0
+W05,Position-statistic variations,192,156,156,0
+W06,Causal sizing,40,40,40,0
+W07,Native 5m,632,152,42,0
+W08,Cross-timeframe gates,78,140,45,0
+W09,Asset transfer,752,378,103,0
