@@ -1,0 +1,12 @@
+{
+  "definitions": 1500,
+  "unique_target_paths": 1494,
+  "duplicate_definitions": 6,
+  "full_stress_finalists": 45,
+  "latest_year_survivors": 8,
+  "previous_year_transfers": 8,
+  "final_passes": 0,
+  "latest_5m_risk_paths": 57780,
+  "previous_5m_risk_paths": 10272,
+  "interpretation": "Counts from one screen; paths and definitions are not independent hypotheses."
+}
