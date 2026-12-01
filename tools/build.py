@@ -4,6 +4,7 @@ import argparse, hashlib, html, json, re, shutil, zipfile
 
 ROOT=Path(__file__).resolve().parents[1]
 EVIDENCE=['intraday-waves.csv','hourly-funnel.json','hourly-transfers.csv','pairs-scenarios.csv','pairs-definitions.json','pairs-lags.csv','recovery-primary.csv','best-quote-flow.csv']
+REPRODUCTION=['README.md','reference.py','event_rules.py','run.py','make_example.py','test_contracts.py','requirements.txt','algorithms.json','record-map.json','verification.json']
 
 def source(name):
  p=(ROOT/name).resolve()
@@ -61,9 +62,9 @@ def render(md,lang):
 def inventory():
  docs=json.loads(source('document-index.json').read_text(encoding='utf-8'))
  studies=json.loads(source('catalog/studies.json').read_text(encoding='utf-8'))
- assert len(docs)==20
+ assert len(docs)==22
  names=['README.md','SITE_GUIDE.md','AGENTS.md','.gitignore','.gitattributes','document-index.json',
-        'tools/build.py','tools/index.html','tools/style.css','tools/app.js','tools/favicon.svg',
+        'tools/build.py','tools/index.html','tools/style.css','tools/app.js','tools/reproduction.js','tools/favicon.svg',
         'catalog/index.json','catalog/stats.json','catalog/studies.json','catalog/records.jsonl','catalog/systems.csv','catalog/results.csv']
  for d in docs:
   assert d['lang'] in ('ru','en') and re.fullmatch(r'[a-z-]+',d['id']) and d['path']==f"{d['lang']}/{d['id']}.md"
@@ -72,6 +73,7 @@ def inventory():
   assert re.fullmatch(r'[a-z0-9-]+',s['id'])
   names.append('catalog/records/'+s['id']+'.json')
  names.extend('evidence/'+n for n in EVIDENCE)
+ names.extend('reproduction/'+n for n in REPRODUCTION)
  return docs,studies,names
 
 def main():
@@ -82,12 +84,14 @@ def main():
  files=[]
  for name in names:
   p=source(name);b=p.read_bytes();files.append({'path':name,'bytes':len(b),'sha256':hashlib.sha256(b).hexdigest()})
- manifest={'edition':'2026-11-29-catalog','scope':'Approved public source files, catalog and documents; generated site and this manifest excluded from the hash list.','files':files}
+ manifest={'edition':'2026-12-01-reconstruction','scope':'Approved public source, catalog, rule references and documents; generated site and this manifest excluded from the hash list.','files':files}
  (ROOT/'evidence/release-manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
  names.append('evidence/release-manifest.json')
  out.mkdir();(out/'assets').mkdir();(out/'data/records').mkdir(parents=True);(out/'downloads').mkdir()
  shutil.copyfile(source('tools/index.html'),out/'index.html')
- for name in ['style.css','app.js','favicon.svg']:shutil.copyfile(source('tools/'+name),out/'assets'/name)
+ for name in ['style.css','app.js','reproduction.js','favicon.svg']:shutil.copyfile(source('tools/'+name),out/'assets'/name)
+ (out/'data/reproduction').mkdir()
+ for name in ['algorithms.json','record-map.json','verification.json']:shutil.copyfile(source('reproduction/'+name),out/'data/reproduction'/name)
  for name in ['index','studies','stats']:shutil.copyfile(source('catalog/'+name+'.json'),out/'data'/f'{name}.json')
  for s in studies:shutil.copyfile(source('catalog/records/'+s['id']+'.json'),out/'data/records'/f"{s['id']}.json")
  document_payload=[]
@@ -96,17 +100,20 @@ def main():
  (out/'data/documents.json').write_text(json.dumps(document_payload,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
  # Download inventory is explicit, including only already approved public files.
  for name in names:
-  if not (name.startswith(('catalog/','evidence/','en/','ru/')) or name=='README.md'):continue
+  if not (name.startswith(('catalog/','evidence/','en/','ru/','reproduction/')) or name=='README.md'):continue
   dst=out/'downloads'/name;dst.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(source(name),dst)
  with zipfile.ZipFile(out/'downloads/catalog.zip','w',zipfile.ZIP_DEFLATED) as z:
   for name in names:
-   if not (name.startswith(('catalog/','evidence/','en/','ru/')) or name=='README.md'):continue
+   if not (name.startswith(('catalog/','evidence/','en/','ru/','reproduction/')) or name=='README.md'):continue
    info=zipfile.ZipInfo(name,date_time=(2026,11,29,0,0,0));info.compress_type=zipfile.ZIP_DEFLATED;info.external_attr=0o100644<<16;z.writestr(info,source(name).read_bytes())
  # Agent download includes public source and instructions, without generated
  # mirrors, working-repository files, market raw data or recursive archives.
  with zipfile.ZipFile(out/'downloads/source.zip','w',zipfile.ZIP_DEFLATED) as z:
   for name in names:
    info=zipfile.ZipInfo(name,date_time=(2026,11,29,0,0,0));info.compress_type=zipfile.ZIP_DEFLATED;info.external_attr=0o100644<<16;z.writestr(info,source(name).read_bytes())
+ with zipfile.ZipFile(out/'downloads/reproduction.zip','w',zipfile.ZIP_DEFLATED) as z:
+  for name in ['reproduction/'+n for n in REPRODUCTION]+['catalog/records.jsonl']:
+   info=zipfile.ZipInfo(name,date_time=(2026,12,1,0,0,0));info.compress_type=zipfile.ZIP_DEFLATED;info.external_attr=0o100644<<16;z.writestr(info,source(name).read_bytes())
  (out/'.nojekyll').write_text('',encoding='utf-8')
  print(json.dumps({'site':str(out),'records':json.loads(source('catalog/stats.json').read_text(encoding='utf-8'))['records'],'studies':len(studies),'source_files':len(names)}))
 

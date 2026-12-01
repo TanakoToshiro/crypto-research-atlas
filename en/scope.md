@@ -25,3 +25,7 @@ Author: [TanakoToshiro](https://github.com/TanakoToshiro). Another public archiv
 A reuse license for the author's text and code has not yet been selected. Public access does not relicense third-party market data; source owners retain their own terms.
 
 This edition is not trading advice or a return promise. Corrections should name the public study, evidence table and a verifiable discrepancy. A new hypothesis cannot confirm an old one without its own test.
+
+## 1 December 2026 update
+
+Approved rule formulas, selected replay references, metadata and offline signal adapters are now included. The [reconstruction guide](reproduce.md) distinguishes synthetic source parity from a complete historical PnL rerun. Historic results and the public record selection are unchanged.

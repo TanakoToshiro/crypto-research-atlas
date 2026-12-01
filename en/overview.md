@@ -35,3 +35,7 @@ Public edition dated 29 November 2026. This is a selected part of a broader rese
 This edition contains 4119 individual records from 15 studies, 88 families and 18939 measurements. Every record includes its definition, parameters, tested scenarios and status. [Systems CSV](../catalog/systems.csv) · [All measurements CSV](../catalog/results.csv) · [Complete records JSONL](../catalog/records.jsonl).
 
 Counts in historical overview documents describe the original stage and can exceed the public subset. The catalog includes the full selection approved for this edition, not the entire working research environment.
+
+## Inspect or reconstruct a rule
+
+Open any catalog record for source formulas and helper functions. Start with the [reconstruction guide](reproduce.md) to run the BNB example and understand which inputs and validation are still required.
