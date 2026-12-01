@@ -26,3 +26,7 @@ Raw data and mirrors are outside this release. Source owners determine data righ
 The [release manifest](../evidence/release-manifest.json) contains relative paths and SHA-256 hashes for published documents and tables. It has no local workspace paths. Hashes do not establish scientific correctness or reproduce the original calculation.
 
 Repeating a trading experiment requires market data, an execution engine and the corresponding assumptions. This documentary archive provides descriptions and results, not the complete executable environment.
+
+## Rule reconstruction
+
+The [reconstruction guide](reproduce.md) explains the added source formulas, data contracts, offline CSV signal adapter and verification limits. Original raw market panels remain outside the package.

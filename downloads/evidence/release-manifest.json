@@ -1,21 +1,21 @@
 {
-  "edition": "2026-11-29-catalog",
-  "scope": "Approved public source files, catalog and documents; generated site and this manifest excluded from the hash list.",
+  "edition": "2026-12-01-reconstruction",
+  "scope": "Approved public source, catalog, rule references and documents; generated site and this manifest excluded from the hash list.",
   "files": [
     {
       "path": "README.md",
-      "bytes": 1834,
-      "sha256": "a087717d7ab44044782ad6e984afe160a2617d812e93e050eb1fb2843c965df3"
+      "bytes": 2623,
+      "sha256": "87bf43799b5d9740aa4da84d3f65b21f3b3f28e018926993d3084e567443b332"
     },
     {
       "path": "SITE_GUIDE.md",
-      "bytes": 3443,
-      "sha256": "b15fd68193a105c29aa6edc5f6da7120ff1fee45c709710db39d12cd203c61f2"
+      "bytes": 4149,
+      "sha256": "29bc440dff7789677865c3139346e755a3e5a9d7cf9af254256f598ed546b17a"
     },
     {
       "path": "AGENTS.md",
-      "bytes": 537,
-      "sha256": "c7491709dd7275d8d522fe9ed439acf8bbacd85dba76ab8865628e10a0ce71c9"
+      "bytes": 822,
+      "sha256": "62cf30e1976dea281491996c76a363e6877463b0ad57b8f872711b044133c80b"
     },
     {
       "path": ".gitignore",
@@ -29,28 +29,33 @@
     },
     {
       "path": "document-index.json",
-      "bytes": 2534,
-      "sha256": "442a07a02a4876c5cd423aa0f1cc09a2a34c4767ab990436d87189793cfc06f3"
+      "bytes": 2770,
+      "sha256": "e4b7a1a1ce70778cd01a319cf13f0e724d41c0a6aa7281c9cfd3ed0f9e6ad4da"
     },
     {
       "path": "tools/build.py",
-      "bytes": 6762,
-      "sha256": "8a6da425dd8f15333d0b468cfd1feebd0679f5d6120736e021a4bbc92a9748e9"
+      "bytes": 7614,
+      "sha256": "0ec5d67ef869bb0ea52fbd9d77ea23df34df4b517af434b94227bc6507862ebf"
     },
     {
       "path": "tools/index.html",
-      "bytes": 2214,
-      "sha256": "5933cc53036f0d8dfe881336a810f63b7f6ef7a66688fb7854465d92a709259e"
+      "bytes": 2274,
+      "sha256": "e28c8df80e7652ff6459324276d61de31e11a4d5dd47029955030768769b4cea"
     },
     {
       "path": "tools/style.css",
-      "bytes": 20531,
-      "sha256": "052a8c8b553c3f38f389be0929939597683632d2769cd8de6510370a6ec478e5"
+      "bytes": 22999,
+      "sha256": "283955ff294cd57f4bc7f3e88ea5c8d0f05b7e94beb32345ec5f64dcff8a9b7e"
     },
     {
       "path": "tools/app.js",
-      "bytes": 62995,
-      "sha256": "6ee2d9821aeb9303ddeb6972c8d9ea6b8d2241b1b2c4de47ef3ccad5280e98b7"
+      "bytes": 65372,
+      "sha256": "07c469f25857b5bccda530f75922371386fbc9ebadf6babf630f2ec127cc5c0a"
+    },
+    {
+      "path": "tools/reproduction.js",
+      "bytes": 11916,
+      "sha256": "b99eaf2d8eeb61c0a14c5725f254e1528c027ae8176d8b16acd4d346485410d6"
     },
     {
       "path": "tools/favicon.svg",
@@ -89,13 +94,13 @@
     },
     {
       "path": "ru/overview.md",
-      "bytes": 4709,
-      "sha256": "50c031b82325e7c0a6ba067590f3199af595ae41a2762030266438c1ef6edc37"
+      "bytes": 5114,
+      "sha256": "773234e02c297ab4a52bebef78c0cbfd5d202f5ac57de7f528b330edc1564412"
     },
     {
       "path": "en/overview.md",
-      "bytes": 2635,
-      "sha256": "5127210843f245006fe67a171f644ff911d262d084316be4b8149ba4d0d90f03"
+      "bytes": 2874,
+      "sha256": "3b17bbfd72475c42360fb7a88e3aa5e1d023f34c96ea6f7b9574168fc825cbb2"
     },
     {
       "path": "ru/findings.md",
@@ -169,23 +174,33 @@
     },
     {
       "path": "ru/data.md",
-      "bytes": 3622,
-      "sha256": "14395c2effc9499d600a04a64809c43c06d220d5e259131041a1fc9f8033bf00"
+      "bytes": 4028,
+      "sha256": "a863a6437e93daa20102f97adb058345c2907ffd977f465f7b0bac109d9b8f00"
     },
     {
       "path": "en/data.md",
-      "bytes": 2277,
-      "sha256": "eff955f1a6e71f20c7106aa091430ae04fd34cdbc9c3c4c997f72fe4b3eb1f2d"
+      "bytes": 2502,
+      "sha256": "7482b8f98ce70f97ce5181be4a3d90195ad0f39d6bcf098f8bb9c1269342c35e"
     },
     {
       "path": "ru/scope.md",
-      "bytes": 3669,
-      "sha256": "43ee506c05dc3cac88118bbebdd5399eb9d1511cd06cd693f7837eaa6a92237d"
+      "bytes": 4224,
+      "sha256": "e844a9c783cc1af7816ca2b5ae5780a6384e8138a069f8e3f555dc0ae2bdd263"
     },
     {
       "path": "en/scope.md",
-      "bytes": 1899,
-      "sha256": "ac5d1ecbb05e401e4b5393c0957959e5201fd83b7fb028090c83f6e9413ee9da"
+      "bytes": 2215,
+      "sha256": "6fe2eb9f1bc11af40c34aa2566dbe646af1136464490bb58b2f6a5c9cf4e04b7"
+    },
+    {
+      "path": "en/reproduce.md",
+      "bytes": 2775,
+      "sha256": "4fc26e0082966d1894a18bf02fafa9517cf0db718c35e763e24f18f458cfa44e"
+    },
+    {
+      "path": "ru/reproduce.md",
+      "bytes": 4902,
+      "sha256": "385fd6ec76e4e743007e8a2c4dbd6dda50b18992432ba8698407787477b169f9"
     },
     {
       "path": "catalog/records/hourly.json",
@@ -301,6 +316,56 @@
       "path": "evidence/best-quote-flow.csv",
       "bytes": 621,
       "sha256": "6e91f9cdb2a66d6b07b1f49361162781badccb9e8461b2306ce911075fc3332c"
+    },
+    {
+      "path": "reproduction/README.md",
+      "bytes": 7895,
+      "sha256": "2ab51bf94cb25d182e5ba3e60a1c12073062fd48469cf659398aea750b38c239"
+    },
+    {
+      "path": "reproduction/reference.py",
+      "bytes": 143463,
+      "sha256": "3bcba10b741acd0b5415651977357b602efbcf5a49ad009ef39df408875ca09c"
+    },
+    {
+      "path": "reproduction/event_rules.py",
+      "bytes": 5718,
+      "sha256": "cb85cf1c74c3ed2c70c8608b6fc0ebb5e93ebe3d981f17dcd859e7bfb7c71a8b"
+    },
+    {
+      "path": "reproduction/run.py",
+      "bytes": 7671,
+      "sha256": "8dd3b75838dae20fe3bd8b2579ea11cb730ba8427d58b57d4212131cd19fa0ff"
+    },
+    {
+      "path": "reproduction/make_example.py",
+      "bytes": 1466,
+      "sha256": "673a9e88e74eb697b0149756091b925b27e4e4ed54096d0734440d6dfc3ea906"
+    },
+    {
+      "path": "reproduction/test_contracts.py",
+      "bytes": 4233,
+      "sha256": "a13c97b565963c2d64cc7dc4fffc67281f940cb7249cd7162794224b97c6e420"
+    },
+    {
+      "path": "reproduction/requirements.txt",
+      "bytes": 27,
+      "sha256": "f36cb59b3a3402cf36f4481c9f15fb2fd98e9961bf4b23cf18473155f5f02de9"
+    },
+    {
+      "path": "reproduction/algorithms.json",
+      "bytes": 1246657,
+      "sha256": "507ecc0de4a49d26a0951240aeda8f8e9ee0f20b80412bf4032e6be964eadaf3"
+    },
+    {
+      "path": "reproduction/record-map.json",
+      "bytes": 681657,
+      "sha256": "fc1abe012e5915e7d1675867b793bba4a849df37b88f18e4930702c16e0d126f"
+    },
+    {
+      "path": "reproduction/verification.json",
+      "bytes": 1206,
+      "sha256": "a9104b972bd6ec11659f83cd0c55f23cab0bdbd3e978569819c3bea9d3019c9d"
     }
   ]
 }

@@ -1,0 +1,27 @@
+{
+  "edition": "2026-12-01-reconstruction",
+  "public_records": 4119,
+  "study_family_recipes": 117,
+  "csv_signal_adapter_records": 2995,
+  "synthetic_source_parity": {
+    "bar_cases": 144,
+    "bar_study_family_combinations": 72,
+    "hourly_event_definitions": 247,
+    "hourly_gate_definitions": 146,
+    "zero_commission_definitions": 369,
+    "best_quote_rules": 2
+  },
+  "formula_review_only": [
+    "book-recovery--recovery-reversal",
+    "book-recovery--weak-depth-continuation"
+  ],
+  "historical_equity_replays_verified_for_this_package": 0,
+  "scope": "Deterministic synthetic input comparisons with recovered implementations; frozen historical results unchanged. No original market panels or complete run environment bundled.",
+  "artifacts": {
+    "reference.py": "3bcba10b741acd0b5415651977357b602efbcf5a49ad009ef39df408875ca09c",
+    "event_rules.py": "cb85cf1c74c3ed2c70c8608b6fc0ebb5e93ebe3d981f17dcd859e7bfb7c71a8b",
+    "run.py": "8dd3b75838dae20fe3bd8b2579ea11cb730ba8427d58b57d4212131cd19fa0ff",
+    "algorithms.json": "507ecc0de4a49d26a0951240aeda8f8e9ee0f20b80412bf4032e6be964eadaf3",
+    "record-map.json": "fc1abe012e5915e7d1675867b793bba4a849df37b88f18e4930702c16e0d126f"
+  }
+}
